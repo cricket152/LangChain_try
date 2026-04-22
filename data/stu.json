@@ -1,0 +1,11 @@
+{
+    "name":"窗边的蟋蟀",
+    "age": 18,
+    "gender": "man",
+    "hobby": ["football","music","Adobe"],
+    "score":{
+        "Chinese":90,
+        "Math":95,
+        "English":88
+    }
+}
