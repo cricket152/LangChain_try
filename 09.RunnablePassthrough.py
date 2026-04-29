@@ -1,5 +1,5 @@
 import os
-from xml.dom.minidom import Document
+from langchain_core.documents import Document
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.output_parsers import StrOutputParser
@@ -7,8 +7,6 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.runnables import RunnablePassthrough
 from langchain_community.embeddings import DashScopeEmbeddings
 from langchain_core.vectorstores import InMemoryVectorStore
-from langchain_community.document_loaders import CSVLoader
-from langchain_chroma.vectorstores import Chroma
 
 def format_func(docs : list[Document]):
     if not docs:
